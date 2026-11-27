@@ -1,0 +1,8 @@
+strands-agents[anthropic]
+python-dotenv
+claude-agent-sdk
+pydantic
+pydantic-ai-slim[anthropic]
+langchain-anthropic
+langchain-core
+langgraph

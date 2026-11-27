@@ -1,0 +1,26 @@
+# Archivos de entorno y credenciales sensibles
+.env
+.env.local
+*.pem
+*.key
+
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Configuraciones locales de editores (VS Code / PyCharm)
+.vscode/
+.idea/
+
+# Logs y archivos temporales
+*.log
+.DS_Store
+Thumbs.db

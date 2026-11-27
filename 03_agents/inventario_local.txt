@@ -1,0 +1,3 @@
+teclado: 15
+raton: 42
+monitor: 8
