@@ -1,5 +1,8 @@
+from pathlib import Path
 from app import crear_cliente_anthropic, llamar_anthropic, obtener_configuracion_anthropic
 from anthropic.types import Message
+
+BASE_DIR = Path(__file__).resolve().parent
 
 
 def consultar_con_herramienta(pregunta: str) -> Message:
